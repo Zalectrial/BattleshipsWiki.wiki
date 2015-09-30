@@ -19,5 +19,7 @@ Here the user plays the game and tries to destroy the enemy ships.
 ## Victory Screen
 The user sees this screen when they win and can enter their initials onto the High Score list.
 # User Interface
+## Splash Screen
+The user does not interact with this screen, it is simply there whilst the game loads for the user. 
 # Gameplay
 # Assets
