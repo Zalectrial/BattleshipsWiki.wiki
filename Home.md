@@ -12,7 +12,7 @@ Battleships is a two player guessing game where each player has a labelled grid 
 
 # Game Screens and Flow
 
-![](github.com/Zalectrial/BattleshipsWiki/blob/master/images/gameflow.png)
+[[BattleshipsWiki/images/gameflow.png]]
 
 ## Splash Screen
 The initial screen the user sees while the game loads
